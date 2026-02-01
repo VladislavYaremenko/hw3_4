@@ -1,0 +1,18 @@
+﻿@URL = https://localhost:7004/
+
+GET {{URL}}books
+
+###
+GET {{URL}}books/1
+
+
+###
+DELETE {{URL}}books/1
+
+###
+DELETE {{URL}}books
+
+###
+POST {{URL}}books
+Content-Type:application/json
+
